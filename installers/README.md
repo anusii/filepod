@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD013 -->
 
-# File Pod Installers
+# FilePod Installers
 
 Flutter supports multiple platform targets. Flutter based apps can run
 native on Android, iOS, Linux, MacOS, and Windows, as well as directly
@@ -18,6 +18,7 @@ Download the latest version:
 
 + **Android**
   [apk](https://solidcommunity.au/installers/filepod.apk);
+
 + **GNU/Linux**
   [deb](https://solidcommunity.au/installers/filepod_amd64.deb) or
   [snap](https://solidcommunity.au/installers/filepod_amd64.snap) or
@@ -96,8 +97,8 @@ Then set up your local installation (only required once):
 ln -s ${HOME}/.local/share/filepod/filepod ${HOME}/.local/bin/
 wget https://raw.githubusercontent.com/anusii/filepod/dev/installers/app.desktop -O ${HOME}/.local/share/applications/filepod.desktop
 sed -i "s/USER/$(whoami)/g" ${HOME}/.local/share/applications/filepod.desktop
-mkdir -p ${HOME}/.local/share/icons/hicolor/256x256/apps/
-wget https://github.com/anusii/filepod/raw/dev/installers/app.png -O ${HOME}/.local/share/icons/hicolor/256x256/apps/filepod.png
+mkdir -p ${HOME}/.local/share/icons/hicolor/512x512/apps/
+wget https://github.com/anusii/filepod/raw/dev/assets/images/app_icon_square.png -O ${HOME}/.local/share/icons/hicolor/512x512/apps/filepod.png
 ```
 
 To install for any user on the computer:
@@ -106,7 +107,7 @@ To install for any user on the computer:
 sudo unzip filepod-linux.zip -d /opt/filepod
 sudo ln -s /opt/filepod/filepod /usr/local/bin/
 wget https://raw.githubusercontent.com/anusii/filepod/dev/installers/app.desktop -O ${HOME}/usr/local/share/applications/filepod.desktop
-wget https://github.com/anusii/filepod/raw/dev/installers/app.png -O ${HOME}/use/local/share/icons/filepod.png
+wget https://github.com/anusii/filepod/raw/dev/assets/images/app_icon_square.png -O ${HOME}/use/local/share/icons/filepod.png
 ```
 
 Once installed you can run the app from the GNOME desktop through
@@ -127,7 +128,7 @@ app. The app should run without the warning next time.
 ## Web -- No Installation Required
 
 No installer is required for a browser based experience of
-Filepod. Simply visit
+FilePod. Simply visit
 [https://filepod.solidcommunity.au](https://filepod.solidcommunity.au).
 
 Also, your Web browser will provide an option in its menus to install

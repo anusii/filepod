@@ -34,6 +34,7 @@ Williams](https://togaware.com/Graham.Williams.html).
 
 ## 1.1 Material UI with solidui 2
 
++ Move to the fluttertmpl copier template [1.1.1 20261219 gjw]
 + Migrate to material_ui with solidui 2 [1.1.0 20261219 gjw]
 
 ## 1.0

@@ -1,0 +1,38 @@
+# Changes here will be overwritten by Copier. Change a value with
+# `copier update --data key=value` or by editing it here and running
+# `copier update`.
+_commit: v0.8.17
+_src_path: gh:gjwgit/fluttertmpl
+kind: app
+android: true
+app: filepod
+owner: anusii
+publisher: ANU SII
+copyright: 2025, Software Innovation Institute ANU
+name: FilePod
+summary: A file browser for your Solid Pod Data Vault
+comment: Simple, Private, Secure Flutter File Browser
+categories:
+- Utility
+keywords:
+- files
+- browser
+- solid
+- pod
+windows:
+  appid: 3adae7e6-9ef2-4a17-cd22-894f624051ba
+install:
+  folder: /var/www/html/web/installers/
+  host: solidcommunity.au
+  prod: true
+  url: https://solidcommunity.au/installers/
+stores: {}
+build: {}
+deb: {}
+snap: {}
+flatpak: null
+description: |
+  FilePod is a demonstration and simple template app that provides a
+  file browser to manage your files stored on a secure and private
+  Solid server hosting your Data Vault on a your personal online data
+  store (Pods).
