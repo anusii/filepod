@@ -48,7 +48,6 @@ AU](https://solidcommunity.au) repository:
 + **Web**
   [solidcommunity](https://filepod.solidcommunity.au/);
 + **Android**
-  [aab](https://solidcommunity.au/installers/filepod.aab) or
   [apk](https://solidcommunity.au/installers/filepod.apk);
 + **GNU/Linux**
   [deb](https://solidcommunity.au/installers/filepod_amd64.deb) or

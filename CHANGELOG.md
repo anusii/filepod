@@ -7,7 +7,6 @@ You can run the app in your
 [**browser**](https://filepod.solidcommunity.au) or else download and
 install locally the latest version from the [Solid Community
 AU](https://solidcommunity.au) or directly: for **Android** as
-[aab](https://solidcommunity.au/installers/filepod.aab) or
 [apk](https://solidcommunity.au/installers/filepod.apk); for
 **GNU/Linux** as
 [deb](https://solidcommunity.au/installers/filepod_amd64.deb) or
@@ -32,6 +31,10 @@ then please show some ❤️ and tap on the star at
 
 This app is authored by Tony Chen and [Graham
 Williams](https://togaware.com/Graham.Williams.html).
+
+## 1.1 Material UI with solidui 2
+
++ Migrate to material_ui with solidui 2 [1.1.0 20261219 gjw]
 
 ## 1.0
 

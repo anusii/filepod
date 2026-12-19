@@ -17,7 +17,6 @@ Run the app online: [**web**](https://filepod.solidcommunity.au).
 Download the latest version:
 
 + **Android**
-  [aab](https://solidcommunity.au/installers/filepod.aab) or
   [apk](https://solidcommunity.au/installers/filepod.apk);
 + **GNU/Linux**
   [deb](https://solidcommunity.au/installers/filepod_amd64.deb) or
