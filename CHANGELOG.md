@@ -34,6 +34,7 @@ Williams](https://togaware.com/Graham.Williams.html).
 
 ## 1.2 Start Without a Pod
 
++ Pod login record now kept by solidui 2.3 [1.2.1 20261224 gjw]
 + Start into app if no Pod, else Login page if timed out [1.2.0 20261224 gjw]
 
 ## 1.1 Material UI with solidui 2

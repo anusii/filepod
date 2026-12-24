@@ -32,20 +32,13 @@ import 'package:solidui/solidui.dart';
 
 import 'package:filepod/app_scaffold.dart';
 import 'package:filepod/constants/app.dart';
-import 'package:filepod/pod_login_record.dart';
 
 // 20260429 gjw This widget is the root of the application. On startup it will
 // call upon [SolidLogin] to connect to the user's Pod stored within the user's
 // data vault on their chosen Solid server.
 
 class App extends StatelessWidget {
-  const App({super.key, this.skipLogin = true});
-
-  /// Whether to go straight into the app at start-up, rather than show the
-  /// login page. A saved session that can be restored goes straight in
-  /// either way. See [PodLoginRecord].
-
-  final bool skipLogin;
+  const App({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -68,10 +61,15 @@ class App extends StatelessWidget {
       // never logged in to a Pod from FilePod, start straight in: the file
       // browser itself asks for a login. Once a Pod has been used, a session
       // that cannot be restored stops at the login page, whose close button
-      // still goes into the app.
+      // still goes into the app. solidui 2.3 now keeps the Pod login record
+      // and decides the start-up (skipLogin unset).
 
       home: SolidLogin(
-        skipLogin: skipLogin,
+        // 20261224 gjw Names FilePod's folder on the Pod and its Pod login
+        // record. The app's name already lowercases to this, so the folder
+        // is unchanged.
+
+        appDirectory: 'filepod',
         title: appTitle.replaceAll(' - ', '\n'),
         image: const AssetImage('assets/images/app_image.jpg'),
         logo: const AssetImage('assets/images/app_icon.png'),
@@ -83,7 +81,7 @@ class App extends StatelessWidget {
                 'com.togaware.filepod://redirect',
                 'http://localhost:4400/redirect.html',
               ],
-        child: const PodLoginRecorder(child: appScaffold),
+        child: appScaffold,
       ),
     );
   }
