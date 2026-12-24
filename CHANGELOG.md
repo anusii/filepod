@@ -32,6 +32,10 @@ then please show some ❤️ and tap on the star at
 This app is authored by Tony Chen and [Graham
 Williams](https://togaware.com/Graham.Williams.html).
 
+## 1.2 Start Without a Pod
+
++ Start into app if no Pod, else Login page if timed out [1.2.0 20261224 gjw]
+
 ## 1.1 Material UI with solidui 2
 
 + Add tests for the home page and app settings [1.1.2 20261219 gjw]

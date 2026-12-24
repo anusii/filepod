@@ -105,8 +105,11 @@ typical SolidScaffold setup that you can adapt for your own project.
 
 The typical workflow is:
 
-1. **Sign in** to your Solid Pod using the SolidLogin screen on first
-   launch.
+1. **Sign in** to your Solid Pod. On first launch FilePod starts
+   straight into the app, where the file browser offers the login.
+   Once this device has been used with a Pod, FilePod starts at the
+   login screen whenever your session has expired, and its close
+   button still goes into the app.
 2. **Browse** to **App Files** to see files specific to FilePod, or
    to **All POD Files** to see your entire Pod from the root.
 3. **Upload** a file from your local device by tapping the upload
